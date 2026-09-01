@@ -1,4 +1,4 @@
-Current Version: 15.24.d57fb2
+Current Version: 15.32.87b266
 =============
 
 What is this?
@@ -13,5 +13,5 @@ Other Applications
 ==========
 
 * To host your MMORPG game server, you can use [The Forgotten Server](https://github.com/otland/forgottenserver)
-* To play your MMORPG game, you can use [OTClient](https://github.com/mehah/otclient)
+* To play your MMORPG game, you can use [OTClient](https://github.com/opentibiabr/otclient)
 * To map your MMORPG game, you can use [RME](https://github.com/hjnilsson/rme/releases)
